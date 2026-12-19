@@ -1,0 +1,380 @@
+[
+  {
+    "id": "yolandas-lemon",
+    "name": "Yolanda's Lemon",
+    "franchise": "RHOBH",
+    "rarity": "Common",
+    "description": "Organically grown. Emotionally significant."
+  },
+  {
+    "id": "kims-returned-bunny",
+    "name": "Kim's Returned Bunny",
+    "franchise": "RHOBH",
+    "rarity": "Legendary",
+    "description": "Unopened. Unwanted. Unforgettable."
+  },
+  {
+    "id": "danas-25-000-sunglasses",
+    "name": "Dana's $25,000 Sunglasses",
+    "franchise": "RHOBH",
+    "rarity": "Epic",
+    "description": "The price is included in every conversation."
+  },
+  {
+    "id": "allison-dubois-e-cigarette",
+    "name": "Allison DuBois' E-Cigarette",
+    "franchise": "RHOBH",
+    "rarity": "Legendary",
+    "description": "Comes with unsolicited predictions about your marriage."
+  },
+  {
+    "id": "dorits-cigarette",
+    "name": "Dorit's Cigarette",
+    "franchise": "RHOBH",
+    "rarity": "Rare",
+    "description": "Best served with a dramatic canyon drive."
+  },
+  {
+    "id": "avivas-prosthetic-leg",
+    "name": "Aviva's Prosthetic Leg",
+    "franchise": "RHONY",
+    "rarity": "Legendary",
+    "description": "Not recommended for dinner parties."
+  },
+  {
+    "id": "dorindas-fish-room-fish",
+    "name": "Dorinda's Fish Room Fish",
+    "franchise": "RHONY",
+    "rarity": "Rare",
+    "description": "Not suitable for overnight guests with high standards."
+  },
+  {
+    "id": "sonjas-toaster-oven",
+    "name": "Sonja's Toaster Oven",
+    "franchise": "RHONY",
+    "rarity": "Epic",
+    "description": "Release date: eventually."
+  },
+  {
+    "id": "lisa-barlows-missing-ring",
+    "name": "Lisa Barlow's Missing Ring",
+    "franchise": "RHOSLC",
+    "rarity": "Legendary",
+    "description": "Last seen somewhere between luxury and airport security."
+  },
+  {
+    "id": "merediths-bathtub",
+    "name": "Meredith's Bathtub",
+    "franchise": "RHOSLC",
+    "rarity": "Common",
+    "description": "Designed for extended periods of disengagement."
+  },
+  {
+    "id": "melissas-sprinkle-cookies",
+    "name": "Melissa's Sprinkle Cookies",
+    "franchise": "RHONJ",
+    "rarity": "Common",
+    "description": "Do not bring to Christmas."
+  },
+  {
+    "id": "teresas-flipped-table",
+    "name": "Teresa's Flipped Table",
+    "franchise": "RHONJ",
+    "rarity": "Legendary",
+    "description": "Some assembly required. Again."
+  },
+  {
+    "id": "kenyas-megaphone",
+    "name": "Kenya's Megaphone",
+    "franchise": "RHOA",
+    "rarity": "Epic",
+    "description": "For when your indoor voice simply isn't enough."
+  },
+  {
+    "id": "nene-cynthias-friendship-contract",
+    "name": "NeNe & Cynthia's Friendship Contract",
+    "franchise": "RHOA",
+    "rarity": "Rare",
+    "description": "Friendship may be terminated in writing."
+  },
+  {
+    "id": "shannons-bowl-of-nine-lemons",
+    "name": "Shannon's Bowl of Nine Lemons",
+    "franchise": "RHOC",
+    "rarity": "Common",
+    "description": "Eight lemons will not suffice."
+  },
+  {
+    "id": "angie-ks-apology-scroll",
+    "name": "Angie K's Apology Scroll",
+    "franchise": "RHOSLC",
+    "rarity": "Epic",
+    "description": "Allow several business days for reading."
+  },
+  {
+    "id": "moniques-binder",
+    "name": "Monique's Binder",
+    "franchise": "RHOP",
+    "rarity": "Legendary",
+    "description": "Contains receipts. Not available for public checkout."
+  },
+  {
+    "id": "kenyas-white-refrigerator",
+    "name": "Kenya's White Refrigerator",
+    "franchise": "RHOA",
+    "rarity": "Rare",
+    "description": "Functional, affordable and apparently unacceptable."
+  },
+  {
+    "id": "alex-mccords-herman-munster-shoes",
+    "name": "Alex McCord's Herman Munster Shoes",
+    "franchise": "RHONY",
+    "rarity": "Rare",
+    "description": "Even luxury fashion makes mistakes."
+  },
+  {
+    "id": "vickis-little-family-van",
+    "name": "Vicki's Little Family Van",
+    "franchise": "RHOC",
+    "rarity": "Rare",
+    "description": "Not approved for airport transportation."
+  },
+  {
+    "id": "dorindas-nutcracker",
+    "name": "Dorinda's Nutcracker",
+    "franchise": "RHONY",
+    "rarity": "Rare",
+    "description": "A Christmas miracle with complicated ownership."
+  },
+  {
+    "id": "adrianas-letter-from-marysols-liver",
+    "name": "Adriana's Letter from Marysol's Liver",
+    "franchise": "RHOM",
+    "rarity": "Epic",
+    "description": "Dictated by an organ. Delivered at a reunion."
+  },
+  {
+    "id": "the-morgan-letters",
+    "name": "The Morgan Letters",
+    "franchise": "RHONY",
+    "rarity": "Epic",
+    "description": "Handle with extreme caution. Preferably not at all."
+  },
+  {
+    "id": "adriennes-soapy-chicken",
+    "name": "Adrienne's Soapy Chicken",
+    "franchise": "RHOBH",
+    "rarity": "Common",
+    "description": "Cleanliness taken several steps too far."
+  },
+  {
+    "id": "karen-hugers-shifted-wig",
+    "name": "Karen Huger's Shifted Wig",
+    "franchise": "RHOP",
+    "rarity": "Rare",
+    "description": "Requires occasional realignment."
+  },
+  {
+    "id": "danielles-mannequin-head",
+    "name": "Danielle's Mannequin Head",
+    "franchise": "RHONJ",
+    "rarity": "Rare",
+    "description": "A surprisingly effective visual aid."
+  },
+  {
+    "id": "heather-dubrows-cake-bow",
+    "name": "Heather Dubrow's Cake Bow",
+    "franchise": "RHOC",
+    "rarity": "Rare",
+    "description": "Decorative only. Do not eat."
+  },
+  {
+    "id": "luanns-pirate-hat",
+    "name": "Luann's Pirate Hat",
+    "franchise": "RHONY",
+    "rarity": "Epic",
+    "description": "Comes with a questionable story about old Italian friends."
+  },
+  {
+    "id": "the-sprinter-van",
+    "name": "The Sprinter Van",
+    "franchise": "RHOSLC",
+    "rarity": "Common",
+    "description": "Seats seven. Holds considerably more drama."
+  },
+  {
+    "id": "kim-zolciaks-wig",
+    "name": "Kim Zolciak's Wig",
+    "franchise": "RHOA",
+    "rarity": "Rare",
+    "description": "Not designed for unexpected tugging."
+  },
+  {
+    "id": "luanns-bush-in-mexico",
+    "name": "Luann's Bush in Mexico",
+    "franchise": "RHONY",
+    "rarity": "Epic",
+    "description": "A remarkably soft landing."
+  },
+  {
+    "id": "bethennys-skinny-margarita",
+    "name": "Bethenny's Skinny Margarita",
+    "franchise": "RHONY",
+    "rarity": "Common",
+    "description": "Business meeting in a glass."
+  },
+  {
+    "id": "the-maloof-hoof",
+    "name": "The Maloof Hoof",
+    "franchise": "RHOBH",
+    "rarity": "Rare",
+    "description": "A footwear collaboration nobody agreed on."
+  },
+  {
+    "id": "villa-rosas-miniature-horse",
+    "name": "Villa Rosa's Miniature Horse",
+    "franchise": "RHOBH",
+    "rarity": "Rare",
+    "description": "An exceptionally compact resident of Beverly Hills."
+  },
+  {
+    "id": "erikas-diamond-earrings",
+    "name": "Erika's Diamond Earrings",
+    "franchise": "RHOBH",
+    "rarity": "Epic",
+    "description": "The paperwork is not included."
+  },
+  {
+    "id": "the-ugly-leather-pants",
+    "name": "The Ugly Leather Pants",
+    "franchise": "RHOBH",
+    "rarity": "Legendary",
+    "description": "Fashion is subjective. Sutton disagrees."
+  },
+  {
+    "id": "suttons-face-roller",
+    "name": "Sutton's Face Roller",
+    "franchise": "RHOBH",
+    "rarity": "Common",
+    "description": "For when the conversation becomes too much."
+  },
+  {
+    "id": "lisa-rinnas-bag-of-pills",
+    "name": "Lisa Rinna's Bag of Pills",
+    "franchise": "RHOBH",
+    "rarity": "Epic",
+    "description": "Contents are none of your business."
+  },
+  {
+    "id": "kathy-hiltons-handheld-fan",
+    "name": "Kathy Hilton's Handheld Fan",
+    "franchise": "RHOBH",
+    "rarity": "Common",
+    "description": "For uncomfortable temperatures and conversations."
+  },
+  {
+    "id": "the-pantygate-underwear",
+    "name": "The Pantygate Underwear",
+    "franchise": "RHOBH",
+    "rarity": "Rare",
+    "description": "Gift receipt strongly recommended."
+  },
+  {
+    "id": "kelly-bensimons-gummy-bears",
+    "name": "Kelly Bensimon's Gummy Bears",
+    "franchise": "RHONY",
+    "rarity": "Common",
+    "description": "A surprisingly important part of the Scary Island diet."
+  },
+  {
+    "id": "phaedras-jar-of-pickles",
+    "name": "Phaedra's Jar of Pickles",
+    "franchise": "RHOA",
+    "rarity": "Rare",
+    "description": "Not your average maternity photoshoot accessory."
+  },
+  {
+    "id": "nenes-blingy-watch",
+    "name": "NeNe's Blingy Watch",
+    "franchise": "RHOA",
+    "rarity": "Epic",
+    "description": "Tells the time and upsets the competition."
+  },
+  {
+    "id": "shannons-broken-plate",
+    "name": "Shannon's Broken Plate",
+    "franchise": "RHOC",
+    "rarity": "Rare",
+    "description": "Ownership remains disputed."
+  },
+  {
+    "id": "lennys-hot-mic",
+    "name": "Lenny's Hot Mic",
+    "franchise": "RHOM",
+    "rarity": "Epic",
+    "description": "Unfortunately, the microphone was still on."
+  },
+  {
+    "id": "merediths-crystal-face-mask",
+    "name": "Meredith's Crystal Face Mask",
+    "franchise": "RHOSLC",
+    "rarity": "Rare",
+    "description": "Disengage, but make it fashion."
+  },
+  {
+    "id": "lisa-rinnas-amsterdam-wine-glass",
+    "name": "Lisa Rinna's Amsterdam Wine Glass",
+    "franchise": "RHOBH",
+    "rarity": "Epic",
+    "description": "No longer available as a matching set."
+  },
+  {
+    "id": "yolandas-glass-refrigerator",
+    "name": "Yolanda's Glass Refrigerator",
+    "franchise": "RHOBH",
+    "rarity": "Rare",
+    "description": "Every vegetable has its own assigned seat."
+  },
+  {
+    "id": "phaedras-donkey-booty-dvd",
+    "name": "Phaedra's Donkey Booty DVD",
+    "franchise": "RHOA",
+    "rarity": "Common",
+    "description": "Results may include a business dispute."
+  },
+  {
+    "id": "karen-hugers-three-wick-candle",
+    "name": "Karen Huger's Three-Wick Candle",
+    "franchise": "RHOP",
+    "rarity": "Rare",
+    "description": "One more wick than the competition."
+  },
+  {
+    "id": "teresas-cookbook",
+    "name": "Teresa's Cookbook",
+    "franchise": "RHONJ",
+    "rarity": "Common",
+    "description": "Includes all the necessary ingredientses."
+  },
+  {
+    "id": "pettifleurs-switch-the-bitch-book",
+    "name": "Pettifleur's Switch the Bitch Book",
+    "franchise": "RHOMelbourne",
+    "rarity": "Rare",
+    "description": "Self-improvement. Preferably for everybody else."
+  },
+  {
+    "id": "gina-lianos-glittery-stilettos",
+    "name": "Gina Liano's Glittery Stilettos",
+    "franchise": "RHOMelbourne",
+    "rarity": "Epic",
+    "description": "Suitable for court appearances and character assassinations."
+  },
+  {
+    "id": "denises-upside-down-jacket",
+    "name": "Denise's Upside-Down Jacket",
+    "franchise": "RHOBH",
+    "rarity": "Legendary",
+    "description": "Can be worn in two directions. Only one is recommended."
+  }
+]
