@@ -79,19 +79,23 @@ header {
 }
 h1 {
   margin: 4cqw 0 0; font: 400 10.2cqw/.87 Shrikhand, sans-serif;
-  letter-spacing: -.055em; transform: rotate(-5deg); color: #ef247e;
+  letter-spacing: -.055em; transform: rotate(-5deg); color: #E95282;
   -webkit-text-stroke: .38cqw #fff5cd; paint-order: stroke fill;
   text-shadow: 0 .043em #ffdfa3, 0 .083em #52153f, 0 .11em .04em #53103c40;
   span { display: block; font-size: .45em; color: #521540; letter-spacing: -.03em; text-shadow: 0 .065em #ffbd52; line-height: 1.16 }
-  span::before, span::after { content: '✦'; font-size: .65em; vertical-align: middle; padding: 0 .45em; color: #ee2479 }
+  span::before, span::after { content: '✦'; font-size: .65em; vertical-align: middle; padding: 0 .45em; color: #E95282 }
 }
 nav { display: flex; justify-content: center; gap: .9em; align-items: center }
 nav button, article button, .close-dialog {
-  display: grid; place-items: center; background: linear-gradient(#fa498f,#c11167); color: #fffaf0;
+  display: grid; place-items: center; background: linear-gradient(#F58A97, #E96887 50%, #CF5060); color: #fffaf0;
   border-radius: 3em; font-weight: 850; padding: .5em 1.55em;
   border: .14em solid #ffe4a4; box-shadow: 0 0 0 1px #a76424, 0 .22em #571344, 0 .38em .6em #62145033;
   transition: filter .2s, transform .2s;
   &:hover { filter: brightness(1.09); transform: translateY(-2px) }
+}
+nav button:first-child, article button {
+  background: linear-gradient(#E95282, #D5436C 50%, #C53860);
+  color: #FFF5E5;
 }
 nav button:last-child, .close-dialog { padding: .7em; background: #501747; border-radius: 50% }
 nav svg { width: 1.55em; height: 1.55em }
